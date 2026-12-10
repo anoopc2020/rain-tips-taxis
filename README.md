@@ -31,6 +31,7 @@ Everything lives in one S3 bucket, with a folder per layer:
 | [`part-2-silver`](part-2-silver) | [Part 2: Cleaning with Glue](https://www.anoopchandran.dev/journal/rain-tips-taxis-part-2-cleaning-messy-data-with-glue) | The two silver Glue jobs, a script to run them locally in AWS's Glue Docker image, and the silver Athena tables |
 | [`part-3-gold`](part-3-gold) | [Part 3: A star schema](https://www.anoopchandran.dev/journal/rain-tips-taxis-part-3-star-schema-around-one-question) | The gold Glue job, the gold Athena tables, and the Trino setup used to cross-check the SQL |
 | [`part-4-redshift`](part-4-redshift) | [Part 4: Redshift Serverless](https://www.anoopchandran.dev/journal/rain-tips-taxis-part-4-redshift-serverless-without-the-scary-bill) | Create the gold tables in Redshift Serverless, load them with `COPY`, and check the counts |
+| [`part-5-chatbot`](part-5-chatbot) | [Part 5: Plain-English questions with Bedrock](https://www.anoopchandran.dev/journal/rain-tips-taxis-part-5-asked-my-warehouse-in-plain-english) | `kb_ask.py`: ask the Bedrock structured knowledge base for the SQL, or for a full answer |
 | [`explore.py`](explore.py) | | Browse every layer locally with SQL (DuckDB), read-only |
 
 ## Running it
