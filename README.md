@@ -42,3 +42,7 @@ Everything lives in one S3 bucket, with a folder per layer:
 
 - [NYC TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page), yellow taxi trips for 2025
 - [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api), hourly weather for New York City
+
+## License
+
+[MIT](LICENSE)
